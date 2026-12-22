@@ -41,17 +41,16 @@ explains the boundaries behind it.
 
 | Repository | Purpose |
 | --- | --- |
-| [ok-console](https://github.com/openkubes/ok-console) | Platform Console prototype with deterministic fixture data and a read-only backend integration path. |
+| [ok-console](https://github.com/openkubes/ok-console) | Web interface for Kubernetes fleet observations, workload evidence and supported cluster access workflows. |
 | [ok-local](https://github.com/openkubes/ok-local) | Local learning and development environment using K3s, Multipass and KubeVirt on macOS. |
 
 ### Cluster Lifecycle & Infrastructure
 
 | Repository | Purpose |
 | --- | --- |
-| [ok-cluster](https://github.com/openkubes/ok-cluster) | Cluster lifecycle engine with Cluster API integration and a bounded `ok` CLI MVP. |
+| [ok-cluster](https://github.com/openkubes/ok-cluster) | Cluster lifecycle engine and `ok` CLI for provisioning, upgrading and retiring Kubernetes clusters on existing Linux hosts. |
 | [ok-linux](https://github.com/openkubes/ok-linux) | Curated Kubernetes host-OS profiles: Talos by default, with a constrained Flatcar/KubeVirt profile. |
-| [ok-rke2](https://github.com/openkubes/ok-rke2) | Ansible role for deploying RKE2 clusters on Hetzner bare-metal servers. |
-| [oke](https://github.com/openkubes/oke) | OpenKubes Kubernetes Engine, with server/agent installation and node-join workflows. |
+| [ok-baremetal-byoh](https://github.com/openkubes/ok-baremetal-byoh) | Cluster API provider for existing Linux hosts. |
 
 ### Platform Capabilities
 
@@ -78,13 +77,12 @@ These repositories are forks of Open-RMF projects, separate from the framework's
 ## Getting Started
 
 1. **Understand the framework:** Visit [Getting Started](https://openkubes.org/getting-started/) and explore the [framework repository](https://github.com/openkubes/openkubes).
-2. **Evaluate the Console:** Follow the [Console documentation](https://openkubes.org/console/) for its local evaluation path. The Console is a prototype; its default fixture mode is not live cluster state.
+2. **Evaluate the Console:** Follow the [Console documentation](https://openkubes.org/console/) for local evaluation with recorded fixtures. See the [release and deployment inventory](https://github.com/openkubes/openkubes/blob/main/docs/releases/inventory.json) for reviewed configurations.
 3. **Learn locally:** Follow the prerequisites and tutorials in [ok-local](https://github.com/openkubes/ok-local) for the Multipass/K3s environment.
-4. **Explore cluster lifecycle tooling:** Read [ok-cluster](https://github.com/openkubes/ok-cluster) for supported workflows and current execution gates. Its CLI MVP is not a general one-command cluster installer.
+4. **Explore cluster lifecycle tooling:** Start with the [BYOH quickstart](https://github.com/openkubes/ok-cluster/blob/main/docs/byoh-quickstart.md) and check the [latest release](https://github.com/openkubes/ok-cluster/releases/latest) for qualified topologies and supported operations.
 
-Maturity and supported environments vary by repository and profile. Check the
-relevant README and validation guidance before deploying; prototype screens and
-roadmap items are not production guarantees.
+Check each repository's README and release notes for its supported environments
+and qualification status.
 
 ## Architecture and Documentation
 
